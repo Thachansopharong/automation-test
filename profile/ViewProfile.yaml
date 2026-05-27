@@ -1,0 +1,40 @@
+appId: com.mysos.mysos
+---
+- tapOn: Setting
+- tapOn: |-
+    Name
+    Nung
+- tapOn: Cancel
+
+- tapOn: |-
+    Email
+    Set Email to get 6 digits (OTP)
+
+- assertVisible: Update Email
+- assertVisible: Please set email to receive 6 digits OTP in order to login without request OTP from Phone number.
+- tapOn:
+    text: Update Email
+    index: 1
+- tapOn: Cancel
+
+# save
+- tapOn: |-
+    Email
+    Set Email to get 6 digits (OTP)
+- tapOn:
+    text: Update Email
+    index: 1
+- inputText: "iamokay@gmail.com"
+
+- assertVisible: Save
+- tapOn: Save
+
+- tapOn: Service
+- scroll
+- scroll
+- scroll
+- scroll
+
+
+- tapOn: Setting
+

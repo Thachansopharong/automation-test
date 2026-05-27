@@ -1,0 +1,4 @@
+appId: com.mysos.mysos
+---
+- launchApp:
+    clearState: true

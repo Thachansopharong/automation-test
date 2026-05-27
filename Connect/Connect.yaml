@@ -1,0 +1,63 @@
+appId: com.mysos.mysos
+---
+# - launchApp:
+#     clearState: true
+
+- tapOn: Connect
+- tapOn: What’s on your mind …?
+- tapOn: What’s on your mind …?
+- inputText: hi 
+
+# - tapOn:
+#     point: 0%,3%
+# - doubleTapOn:
+#     point: 0%,3%
+# - tapOn: Post
+- back
+
+
+
+
+- tapOn: What’s on your mind …?
+- tapOn: What’s on your mind …?
+- inputText: hi
+# - assertVisible: Public
+# - tapOn: Public # in case that  friend and only you
+
+- tapOn:
+    text: Friends
+    optional: true
+
+- tapOn:
+    text: Only you
+    optional: true
+- tapOn:
+    text: Public
+    optional: true
+
+- tapOn: Friend
+- tapOn: Only You
+- tapOn: Public
+- doubleTapOn:
+    point: 0%,4%
+- tapOn: What’s on your mind …?
+- tapOn: What’s on your mind …?
+- tapOn:
+    text: Friends
+    optional: true
+
+- tapOn:
+    text: Only you
+    optional: true
+- tapOn:
+    text: Public
+    optional: true
+
+- tapOn: Only You
+# - tapOn: Done
+- back
+- tapOn: What’s on your mind …?
+- back
+
+
+

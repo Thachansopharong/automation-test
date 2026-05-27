@@ -1,0 +1,34 @@
+appId: ${APP_ID}
+---
+# - launchApp:
+#     clearState: true
+- tapOn: |-
+    E-commerce
+    Buy and Sell Online
+- tapOn: |-
+    0.0
+    $200.00
+    medicine
+    cafe
+- tapOn: Add to Cart
+- tapOn: Add to Cart
+# - doubleTapOn:
+#     point: 68%,11%
+- tapOn:
+    point: 64%,4%
+
+# - tapOn:
+#     point: 64%,4%
+# if i want to tapOn on the specific index with the random items how to do it
+# you can help me write it here
+- tapOn:
+    text: cafe
+    index: 0
+# no detection
+
+# - tapOn: Purcash Now
+# - doubleTapOn:
+#     point: 13%,90%
+# - longPressOn:
+#     point: 6%,86%
+

@@ -1,0 +1,40 @@
+                # appId: com.mysos.mysos
+appId: ${APP_ID}
+
+---
+- launchApp:
+    clearState: true
+- runScript:
+    file: ../data/Login.js
+    env:
+      userRole: ${role}
+      lang: ${language}
+
+# - assertVisible: "No thanks"
+- tapOn:
+    text: "No thanks"
+    optional: true
+- doubleTapOn: English
+
+- tapOn: |-
+    Log In
+    Tab 2 of 2
+
+- tapOn: Phone
+
+- inputText: ${output.Username}
+
+- tapOn: Log in
+
+# tap on OTP field
+- tapOn:
+    point: 11%,45%
+
+- inputText: ${output.OTP}
+
+- tapOn: Verify
+
+- tapOn: Password
+- inputText: ${output.Password}
+
+- tapOn: Verify

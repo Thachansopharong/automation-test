@@ -1,0 +1,34 @@
+appId: com.mysos.mysos
+---
+# - launchApp:
+#     clearState: true
+- tapOn: Connect
+# - tapOn:
+#     point: 80%,7%
+# - assertVisible: Search
+# - tapOn: Search
+# - runFlow:
+#     when:
+#       visible: Search
+
+#     commands:
+#       - tapOn: Search
+#       - inputText: Leap Sakorl
+# - assertVisible: Leap Sakorl
+
+- tapOn: |-
+    Leap Sakorl
+    23 h
+    •
+- scroll
+- scroll
+- tapOn:
+    text: ".* Comments"
+- tapOn: Message
+- inputText: Beautiful mommy
+- doubleTapOn:
+    point: 95%,95%
+
+# - assertVisible: Leap Sakorl
+# - tapOn: Leap Sakorl
+

@@ -1,0 +1,48 @@
+appId: com.mysos.mysos
+# env:
+#   data: ${readFile("data/user.yaml")}
+
+---
+- launchApp:
+    clearState: true # This clears the app state before launching
+- assertVisible: "No thanks"
+- tapOn: "No thanks"
+- doubleTapOn: English
+
+- tapOn: |-
+    Log In
+    Tab 2 of 2
+
+- tapOn: Phone
+#     text: "Phone"
+#     id: "phone_field" # Adjust the ID if necessary
+- inputText: ${Username} #"093211943" # Replace with the actual phone number you want to input- tapOn: Receive 6 digits number from Email
+# - tapOn: Receive 6 digits number from Email
+- tapOn: Log in
+
+# case medium Phone coordinates
+- tapOn:
+    point: 11%,45% # real inspect  11 -7 = 4% ,41-4 = 45%
+
+# if the case Pixel_Folds enable this commnet
+# it tab on the OTP input  when (coordinate)
+# - tapOn:
+#     point: 21%,59%
+
+# have to enter OTP
+- inputText: ${OTP} #"123456" #value as the OTP
+
+- tapOn: Verify
+
+- tapOn: Password
+- inputText: ${Password} #"123456789"
+# - hideKeyboard:
+#     optional: true
+# in cast pixel_fold show the keyboard not close tabOn Verify close Keyboard
+
+# - tapOn:
+#     point: 87%,86%
+
+# then verify
+
+- tapOn: Verify

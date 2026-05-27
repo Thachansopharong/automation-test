@@ -1,0 +1,43 @@
+appId: com.mysos.mysos
+---
+# - launchApp:
+#     clearState: true
+- tapOn: Chat
+- tapOn: Add Contact
+- tapOn: Search
+# - back
+- doubleTapOn:
+    point: 8%,7%
+
+- tapOn: Add Contact
+- assertVisible: Contact
+- assertVisible: Search
+- tapOn: Search
+- inputText: hi
+- eraseText
+- doubleTapOn:
+    point: 8%,7%
+- tapOn: Add Group
+- assertVisible: Create Group Chat
+- tapOn: Search
+- inputText: leaps
+- runFlow:
+    when:
+      visible: leaps
+    commands:
+      # - tapOn: lea
+      - eraseText
+      - inputText: newname
+# - if that check users. than remove
+- eraseText
+- tapOn:
+    point: 0%,16%
+- tapOn: |-
+    Leap Sakorl
+    +855968031632
+- tapOn: NEXT
+- tapOn: Group Name
+- runScript: ../utils/randomWords.js
+- inputText: ${output.word}
+- inputText: comboHub1
+- tapOn: Create
